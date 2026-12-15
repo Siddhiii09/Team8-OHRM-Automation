@@ -1,0 +1,19 @@
+{
+  "name": "pom_orangehrm-playwright-recruitment-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:pom": "npx playwright test",
+    "test:bdd": "npx cucumber-js"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.2",
+    "xlsx": "^0.18.5"
+  }
+}
